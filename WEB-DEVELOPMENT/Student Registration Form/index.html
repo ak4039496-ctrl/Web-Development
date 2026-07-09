@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Registration Form -->
+    <div class="form-box">
+
+        <h2>Student Registration</h2>
+
+        <form>
+
+            <!-- Full Name -->
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="Enter your name">
+
+            <!-- Email -->
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="Enter your email">
+
+            <!-- Password -->
+            <label for="password">Password</label>
+            <input type="password" id="password" placeholder="Create password">
+
+            <!-- Gender -->
+            <label>Gender</label>
+
+            <div class="gender">
+                <label><input type="radio" name="gender"> Male</label>
+                <label><input type="radio" name="gender"> Female</label>
+            </div>
+
+            <!-- Course -->
+            <label for="course">Course</label>
+
+            <select id="course">
+                <option>Select Course</option>
+                <option>BCA</option>
+                <option>BBA</option>
+                <option>B.Com</option>
+                <option>B.Sc</option>
+            </select>
+
+            <!-- Submit Button -->
+            <button type="submit">Register</button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
