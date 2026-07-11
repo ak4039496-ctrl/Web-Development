@@ -1,0 +1,90 @@
+/* Remove default spacing */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    background: #e8edf3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+/* Login Box */
+.login-box {
+    width: 340px;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Heading */
+.login-box h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+/* Labels */
+label {
+    display: block;
+    margin-bottom: 6px;
+    margin-top: 14px;
+    font-weight: bold;
+}
+/* Input Fields */
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+
+}
+
+/* Remember & Forgot Password */
+.options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+/* Checkbox */
+.remember {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: normal;
+}
+/* Link */
+.options a {
+    text-decoration: none;
+    color: #0066cc;
+}
+.options a:hover {
+    text-decoration: underline;
+}
+/* Button */
+button {
+    width: 100%;
+    padding: 11px;
+    border: none;
+    border-radius: 5px;
+    background: #0066cc;
+    color: #ffffff;
+    cursor: pointer;
+    font-size: 16px;
+}
+/* Hover */
+button:hover {
+    background: #004c99;
+}
