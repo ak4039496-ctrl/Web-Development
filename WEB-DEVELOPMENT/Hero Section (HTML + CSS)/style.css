@@ -1,0 +1,80 @@
+/* Remove default browser spacing */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+/* Body Styling */
+body{
+    font-family:Arial, sans-serif;
+}
+/* Hero Section */
+.hero{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:linear-gradient(135deg,#2563eb,#7c3aed);
+    color:white;
+    padding:20px;
+}
+
+/* Hero Content */
+.hero-content{
+    max-width:700px;
+}
+/* Main Heading */
+
+.hero-content h1{
+    font-size:52px;
+    margin-bottom:20px;
+
+}
+
+/* Description */
+.hero-content p{
+    font-size:18px;
+    line-height:1.8;
+    margin-bottom:35px;
+
+}
+/* Button Container */
+.hero-buttons{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+
+}
+/* Common Button Style */
+.hero-buttons a{
+    text-decoration:none;
+    padding:14px 28px;
+    border-radius:6px;
+    font-weight:bold;
+    transition:.3s;
+
+}
+/* Primary Button */
+.btn-primary{
+    background:white;
+    color:#4269be;
+}
+/* Primary Button Hover */
+.btn-primary:hover{
+    background:#e5e7eb;
+}
+
+/* Secondary Button */
+.btn-secondary{
+    border:2px solid white;
+    color:white;
+}
+
+/* Secondary Button Hover */
+.btn-secondary:hover{
+    background:white;
+    color:#2563eb;
+}

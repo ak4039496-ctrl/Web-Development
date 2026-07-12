@@ -1,0 +1,42 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #161c34;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.counter-box {
+    background: rgb(203, 183, 183);
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+#number {
+    font-size: 60px;
+    font-weight: bold;
+    color: #2f3542;
+    margin: 20px;
+}
+button {
+    font-size: 16px;
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#click-btn {
+    background-color: #2ed573;
+    color: white;
+}
+
+#reset-btn {
+    background-color: #ffa502;
+    color: white;
+}

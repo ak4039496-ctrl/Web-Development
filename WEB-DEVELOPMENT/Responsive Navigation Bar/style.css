@@ -1,0 +1,92 @@
+/* Remove default spacing */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* Body Styling */
+
+body{
+
+    font-family:Arial, sans-serif;
+    background:#f5f5f5;
+}
+
+/* Navigation Bar */
+
+.navbar{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#1f2937;
+    padding:18px 50px;
+}
+
+/* Website Logo */
+
+.logo{
+
+    color:#ffffff;
+
+    font-size:24px;
+
+    font-weight:bold;
+}
+
+/* Navigation Menu */
+
+.nav-links{
+
+    display:flex;
+
+    list-style:none;
+
+    gap:30px;
+}
+
+/* Navigation Links */
+
+.nav-links a{
+
+    color:white;
+
+    text-decoration:none;
+
+    font-size:16px;
+
+    transition:0.3s;
+}
+
+/* Hover Effect */
+
+.nav-links a:hover{
+
+    color:#38bdf8;
+}
+
+/* Login Button */
+
+.login-btn{
+
+    text-decoration:none;
+
+    color:white;
+
+    background:#2563eb;
+
+    padding:10px 18px;
+
+    border-radius:6px;
+
+    transition:0.3s;
+}
+
+/* Login Button Hover */
+
+.login-btn:hover{
+
+    background:#1d4ed8;
+}
