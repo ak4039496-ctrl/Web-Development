@@ -1,0 +1,97 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    background:#0d1117;
+}
+
+/* Button */
+.btn{
+    position:relative;
+    padding:16px 48px;
+    font-size:18px;
+    font-weight:600;
+    color:#fff;
+    background:#161b22;
+    border:none;
+    border-radius:50px;
+    cursor:pointer;
+    letter-spacing:1px;
+    transition:0.3s ease;
+}
+
+/* Animated Glow */
+.btn::before{
+    content:"";
+    position:absolute;
+    inset:-4px;
+    border-radius:50px;
+    background:linear-gradient(
+        90deg,
+        #ff0000,
+        #ff7300,
+        #fffb00,
+        #48ff00,
+        #00ffd5,
+        #0066ff,
+        #8a2be2,
+        #ff00c8,
+        #ff0000
+    );
+    background-size:300%;
+    animation:rainbow 6s linear infinite;
+    filter:blur(10px);
+    opacity:0;
+    transition:.4s;
+    z-index:-2;
+}
+
+/* Inner Background */
+.btn::after{
+    content:"";
+    position:absolute;
+    inset:2px;
+    background:#161b22;
+    border-radius:48px;
+    z-index:-2;
+}
+
+/* Hover Effect */
+.btn:hover{
+    color:#00ffd5;
+    transform:translateY(-4px);
+    box-shadow:0 10px 25px rgba(0,255,213,.25);
+}
+
+.btn:hover::before{
+    opacity:1;
+}
+
+/* Click Effect */
+.btn:active{
+    transform:scale(.96);
+}
+
+/* Shine Animation */
+.btn span{
+    position:relative;
+    z-index:2;
+}
+
+@keyframes rainbow{
+    0%{
+        background-position:0%;
+    }
+    100%{
+        background-position:300%;
+    }
+}
