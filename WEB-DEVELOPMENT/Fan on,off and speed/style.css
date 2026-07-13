@@ -1,0 +1,144 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#b7e9ff,#eef8ff);
+    font-family:Arial,Helvetica,sans-serif;
+}
+
+.container{
+    text-align:center;
+}
+
+/* Fan Head */
+.fan{
+    position:relative;
+    width:260px;
+    height:260px;
+    margin:auto;
+    border:8px solid #666;
+    border-radius:50%;
+    background:#fafafa;
+    box-shadow:0 10px 25px rgba(0,0,0,.3);
+    animation:spin 1s linear infinite;
+    animation-play-state:paused;
+}
+
+/* Fan Grill */
+.fan::before{
+    content:"";
+    position:absolute;
+    inset:15px;
+    border-radius:50%;
+    border:2px solid #999;
+}
+
+.fan::after{
+    content:"";
+    position:absolute;
+    inset:30px;
+    border-radius:50%;
+    border:2px solid #bbb;
+}
+
+/* Center Motor */
+.center{
+    position:absolute;
+    width:45px;
+    height:45px;
+    background:radial-gradient(circle,#666,#111);
+    border-radius:50%;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    z-index:10;
+    box-shadow:0 0 12px rgba(0,0,0,.4);
+}
+
+/* Blades */
+.blade{
+    position:absolute;
+    width:45px;
+    height:110px;
+    left:50%;
+    top:18px;
+    margin-left:-22px;
+    background:linear-gradient(to bottom,#00bfff,#005eff);
+    border-radius:50% 50% 10px 10px;
+    transform-origin:50% 112px;
+}
+
+.b1{
+    transform:rotate(0deg);
+}
+
+.b2{
+    transform:rotate(120deg);
+}
+
+.b3{
+    transform:rotate(240deg);
+}
+
+/* Stand */
+.stand{
+    width:14px;
+    height:180px;
+    margin:auto;
+    background:linear-gradient(#777,#222);
+}
+
+/* Base */
+.base{
+    width:180px;
+    height:25px;
+    margin:auto;
+    background:#222;
+    border-radius:50px;
+    box-shadow:0 8px 15px rgba(0,0,0,.3);
+}
+
+/* Buttons */
+.controls{
+    margin-top:25px;
+}
+
+button{
+    padding:12px 20px;
+    margin:6px;
+    border:none;
+    border-radius:30px;
+    font-size:16px;
+    font-weight:bold;
+    color:#fff;
+    background:#0077ff;
+    cursor:pointer;
+    transition:.3s;
+    box-shadow:0 5px 12px rgba(0,0,0,.25);
+}
+
+button:hover{
+    background:#0056d6;
+    transform:translateY(-3px);
+}
+
+button:active{
+    transform:scale(.95);
+}
+
+/* Rotation Animation */
+@keyframes spin{
+    from{
+        transform:rotate(0deg);
+    }
+    to{
+        transform:rotate(360deg);
+    }
+}

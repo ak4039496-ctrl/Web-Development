@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animated Fan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="fan">
+            <div class="center"></div>
+            <div class="blade b1"></div>
+            <div class="blade b2"></div>
+            <div class="blade b3"></div>
+        </div>
+
+        <div class="stand"></div>
+        <div class="base"></div>
+
+        <div class="controls">
+            <button onclick="toggleFan()">ON / OFF</button>
+            <button onclick="setSpeed('2s')">Low</button>
+            <button onclick="setSpeed('1s')">Medium</button>
+            <button onclick="setSpeed('0.4s')">High</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
