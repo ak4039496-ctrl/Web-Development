@@ -1,0 +1,56 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #ff9a9e 0%, #fad0c4 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.clicker-container {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    text-align: center;
+    width: 250px;
+}
+
+/* The Heart Styling */
+.heart {
+    font-size: 100px; /* Big size */
+    cursor: pointer;
+    user-select: none; /* Prevents selecting the heart text on double click */
+    transition: transform 0.1s ease;
+}
+
+/* 1. Small Hover Interaction */
+.heart:hover {
+    transform: scale(1.05);
+}
+
+/* 2. Main POP Animation class (added by JS) */
+.pulse {
+    animation: popHeart 0.3s ease-out;
+}
+
+/* 3. Defining the animation steps */
+@keyframes popHeart {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.4); } /* Grows big and fast */
+    100% { transform: scale(1); } /* Returns to normal */
+}
+
+.stats h2 {
+    margin: 20px 0 5px 0;
+    color: #ff6b6b;
+    font-size: 20px;
+}
+
+#count {
+    font-size: 40px;
+    font-weight: bold;
+    color: #333;
+    margin: 0;
+}
