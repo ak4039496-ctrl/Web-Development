@@ -1,0 +1,88 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f3f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.thermostat-card {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 24px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    width: 260px;
+}
+
+h2 {
+    color: #2c3e50;
+    font-size: 18px;
+    margin: 0;
+}
+
+#mode-text {
+    color: #3498db; /* Default cool blue */
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin: 5px 0 25px 0;
+}
+
+/*  The Thermostat Ring */
+.temp-ring {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    margin: 0 auto 25px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle, #ffffff 70%, #ecf0f1 100%);
+    border: 6px solid #3498db; /* Starts out cool blue */
+    box-shadow: 0 8px 16px rgba(0,0,0,0.06);
+    /* Smooth transitions for color transformations */
+    transition: border-color 0.4s ease, transform 0.15s ease-out;
+}
+
+#temp-display {
+    font-size: 36px;
+    font-weight: bold;
+    color: #2c3e50;
+    font-family: monospace;
+}
+
+/* Control Arrow Buttons Container */
+.control-group {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+button {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: none;
+    background-color: #f1f2f6;
+    color: #2c3e50;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+button:hover {
+    background-color: #e4e7eb;
+}
+
+button:active {
+    transform: scale(0.9);
+}
+
+/* Dynamic Hot State added by JavaScript */
+.hot-mode {
+    border-color: #e74c3c !important; /* Changes ring border to red */
+}
